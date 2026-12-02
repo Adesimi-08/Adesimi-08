@@ -21,10 +21,28 @@ My work sits at the intersection of data analytics, education and sustainable de
 - Monitoring and Evaluation
 - Sustainable Development Goal 4 (Quality Education)
 
-### 🚀 My Projects
-I use this space to document my analytical projects, technical development and practical learning journey.
+### Featured Projects
 
-Explore my repositories below to see my work.
+1. Out-of-School Children in Nigeria | Power BI
+
+An education data analysis project exploring school enrolment patterns, out-of-school children and regional education gaps.
+"View Project" (https://github.com/Adesimi-08/Out_of_School-Children-Dashboard-)
+
+2. HR Analytics Dashboard | Excel
+
+An interactive dashboard exploring workforce demographics, employee distribution, attrition, job roles and other HR trends.
+"View Project" (https://github.com/Adesimi-08/Hr_Analytics_Dashboard_Excel)
+
+3. Fitness & Workout Dashboard | Power BI
+
+A data visualisation project examining user activity, workout patterns and fitness metrics.
+"View Project" (https://github.com/Adesimi-08/Fitness-Workout-Dashboard)
+
+4. Employee Leave Tracker | Excel
+
+An Excel-based HR tool that evaluates leave eligibility using predefined conditions and provides automated summaries and visual reporting.
+"View Project" (https://github.com/Adesimi-08/Employee-Leave-Tracker)
+
 
 ### 🤝 Let's Connect
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/similoluwa-adewusi-6312ba24a/)
