@@ -16,7 +16,7 @@ My work sits at the intersection of data analytics, education and sustainable de
 
 ### 📊 Areas of Interest
 - Education Data Analytics
-- Business Intelligence
+- Academic Research
 - Research and Data Analysis
 - Monitoring and Evaluation
 - Sustainable Development Goal 4 (Quality Education)
