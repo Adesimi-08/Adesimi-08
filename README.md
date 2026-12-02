@@ -1,7 +1,7 @@
 
 # Hi, I'm Similoluwa Adewusi 👋
 
-### Emerging Data Analyst | Education Data | Business Intelligence | SDG Advocate
+### Emerging Data Analyst | Education Data | Research Analytics| SDG Advocate
 
 I am an emerging data analyst with a background in Educational Management and an interest in using data to support evidence-based decision-making.
 
